@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "undertonez",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "subtractive",
+    "polyphonic",
+    "polyrhythm",
+    "sequencer",
+    "bass",
+    "lead",
+    "pads",
+    "vintage"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

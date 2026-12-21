@@ -1,0 +1,18 @@
+{
+  "name": "Undertonez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Undz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/undertonez-arm32.so",
+  "file64": "VST/undertonez-arm64.so",
+  "description": "Subharmonic synthesizer. Two manuals, each a sawtooth master with three dividers that play its undertones (the master's pitch divided by 1 to 24), locked to it like the dividers of the 1930s string-manual instruments. Two formant filters, a noise source, tube drive, glide and pressure swell. Four rhythm dividers step two four-step sequences through pitches or undertones, and Pulse beats every undertone at its own division of the tempo, so chords turn into polyrhythms.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
