@@ -90,3 +90,6 @@ Greasy.wtf: https://greasy.wtf/cratez
 
 MIT, Copyright (c) 2026 GreasyCratez. Fonts: Barlow Semi Condensed and Titillium Web (SIL Open Font License, see
 `tools/fonts/`).
+
+More plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez) and [mpcplug.com](https://mpcplug.com).
+The plugins are free. [Leave a tip](https://ko-fi.com/greazy).
